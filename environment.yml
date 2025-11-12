@@ -1,0 +1,16 @@
+name: chatbot-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - tk
+  - pip:
+      - llama-index==0.13.0
+      - llama-index-core==0.13.0
+      - llama-index-embeddings-huggingface
+      - llama-index-llms-ollama
+      - pymupdf
+      - transformers
+      - torch
